@@ -1,0 +1,30 @@
+.bankacount{
+    display: flex;
+    justify-content: space-between;
+}
+.bankacount p{
+    margin: 0;
+}
+.bankname{
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    font-weight: 500px;
+    font-size: 15px;
+    line-height: 120%;
+    color: var(--neutral-text);
+    align-items: center;
+}
+
+.saldo{
+    font-size: 15px;
+    line-height: 120%;
+    font-weight: 500;
+    color: var(--neutral-text);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.logo{
+    height: 15px;
+}
